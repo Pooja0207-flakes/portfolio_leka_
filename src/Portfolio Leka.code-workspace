@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Desktop/Portfolio Leka"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "components"
+		},
+		{
+			"path": "hooks"
+		},
+		{
+			"path": "lib"
+		},
+		{
+			"path": "pages"
+		}
+	],
+	"settings": {}
+}
